@@ -9,7 +9,7 @@
 [![Email](https://img.shields.io/badge/Email-ykhn563%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ykhn563@gmail.com)
 [![Ask my AI](https://img.shields.io/badge/Ask%20yakov.LLM-about%20my%20code-7c3aed?style=for-the-badge&logo=openai&logoColor=white)](https://yakov-ashgar27.github.io/yakov.LLM/)
 
-**9 complete projects** · **500+ automated tests** · **DFD + ERD for every data-driven system** · **5 live apps you can open right now**
+**9 complete projects** · **500+ automated tests** · **DFD + ERD for every data-driven system** · **9 live apps you can open right now**
 
 </div>
 

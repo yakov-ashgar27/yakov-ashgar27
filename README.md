@@ -9,7 +9,7 @@
 [![Email](https://img.shields.io/badge/Email-ykhn563%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ykhn563@gmail.com)
 [![Ask my AI](https://img.shields.io/badge/Ask%20yakov.LLM-about%20my%20code-7c3aed?style=for-the-badge&logo=openai&logoColor=white)](https://yakov-ashgar27.github.io/yakov.LLM/)
 
-**9 complete projects** · **500+ automated tests** · **DFD + ERD for every data-driven system** · **9 live apps you can open right now**
+**10 complete projects** · **500+ automated tests** · **DFD + ERD for every data-driven system** · **10 live apps you can open right now**
 
 </div>
 
@@ -42,7 +42,7 @@ The phone camera tracks the trainee's skeleton, counts reps and corrects techniq
 
 - Pose estimation runs **on the device** (Web Worker): video never reaches the server.
 - Full spec: 20 user stories, DFD, ERD and a normalized **17-table** schema, RBAC.
-- Offline-first sync via IndexedDB; **66 tests** in CI on **SQLite, PostgreSQL and SQL Server**.
+- Offline-first sync via IndexedDB; **179 tests**, with the server suite running in CI on **SQLite, PostgreSQL and SQL Server**.
 
 `React PWA` `MediaPipe` `FastAPI` `SQL Server / PostgreSQL` `Redis + RQ`
 
@@ -171,6 +171,20 @@ Scores every card transaction as it arrives (**APPROVE / REVIEW / BLOCK**) with 
 `FastAPI` `Redis Streams` `PostgreSQL` `scikit-learn` `React` `Docker`
 
 [Quick start (1 command)](https://github.com/yakov-ashgar27/guardstream#quick-start) · [📐 DFD & ERD](https://github.com/yakov-ashgar27/guardstream/blob/main/docs/DIAGRAMS.md) · [Code](https://github.com/yakov-ashgar27/guardstream)
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://yakov-ashgar27.github.io/demo/signalmap/#demo"><img src="https://yakov-ashgar27.github.io/img/projects/signalmap.webp" alt="SignalMap Pro reception map with the best spot marked" width="50%"></a>
+
+### [📶 SignalMap Pro](https://github.com/yakov-ashgar27/signalmap-pro)
+Maps reception in a room from real measurements, marks **the best spot**, and helps a weak connection: channel, DNS and packet-size checks, plus a filter for background traffic. One shared interface on **Windows, Android and the browser**.
+
+**Honest by design:** the map never shows a value better than the best measured one, and it says so when the data can't give an answer. **32 tests**.
+
+`JavaScript` `WebGL2` `Python` `FastAPI` `Kotlin` `Capacitor`
+
+**[▶ Live demo](https://yakov-ashgar27.github.io/demo/signalmap/#demo)** (Hebrew, simulated readings) · [Code](https://github.com/yakov-ashgar27/signalmap-pro)
 </td>
 </tr>
 </table>

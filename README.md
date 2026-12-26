@@ -9,7 +9,7 @@
 [![Email](https://img.shields.io/badge/Email-ykhn563%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ykhn563@gmail.com)
 [![Ask my AI](https://img.shields.io/badge/Ask%20yakov.LLM-about%20my%20code-7c3aed?style=for-the-badge&logo=openai&logoColor=white)](https://yakov-ashgar27.github.io/yakov.LLM/)
 
-**10 complete projects** · **500+ automated tests** · **DFD + ERD for every data-driven system** · **10 live apps you can open right now**
+**11 complete projects** · **500+ automated tests** · **DFD + ERD for every data-driven system** · **11 live apps you can open right now**
 
 </div>
 
@@ -137,6 +137,34 @@ An AI assistant that has read every one of my repositories. Each answer cites th
 `Python (zero dependencies)` `JavaScript` `LLM APIs` `SSE streaming` `GitHub Actions`
 
 **[▶ Try it](https://yakov-ashgar27.github.io/yakov.LLM/)** · [📐 DFD & data model](https://github.com/yakov-ashgar27/yakov.LLM/blob/main/docs/DIAGRAMS.md) · [Code](https://github.com/yakov-ashgar27/yakov.LLM)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🔎 Information retrieval project
+
+<table>
+<tr>
+<td width="42%" valign="top">
+<a href="https://clean-lease.onrender.com"><img src="https://yakov-ashgar27.github.io/img/projects/clean-lease.webp" alt="Clean Lease: a contract drawn as a building, one lit window per clause" width="100%"></a>
+</td>
+<td valign="top">
+
+### [🏠 Clean Lease](https://github.com/yakov-ashgar27/clean-lease)
+**Agentic RAG · course project, University of Haifa**
+
+Upload a Hebrew rental contract. An agent compares every clause with Israeli rental law, marks what conflicts with it and suggests fairer wording, always quoting the source.
+
+- **Search engine written from scratch**: inverted index, BM25, vector search (LSA), rank fusion, query expansion and relevance feedback.
+- The agent picks tools over **MCP**, including two live public APIs, and a second agent rejects findings without a source.
+- Independent test on 24 clauses written by ChatGPT: **9 of 12** unfair ones found on the first run, **0 false alarms** on 12 fair ones.
+
+`Python` `FastAPI` `MCP` `NumPy` `Tesseract OCR` `PWA` `Docker`
+
+**[▶ Open the app](https://clean-lease.onrender.com)** (Hebrew, first load can take a minute) · [Project page](https://yakov-ashgar27.github.io/clean-lease.html) · [Code](https://github.com/yakov-ashgar27/clean-lease)
 
 </td>
 </tr>

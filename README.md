@@ -160,7 +160,8 @@ Upload a Hebrew rental contract. An agent compares every clause with Israeli ren
 
 - **Search engine written from scratch**: inverted index, BM25, vector search (LSA), rank fusion, query expansion and relevance feedback.
 - The agent picks tools over **MCP**, including two live public APIs, and a second agent rejects findings without a source.
-- Independent test on 24 clauses written by ChatGPT: **9 of 12** unfair ones found on the first run, **0 false alarms** on 12 fair ones.
+- Independent test on 24 clauses written by ChatGPT: **9 of 12** unfair ones found on the first run, **0 false alarms** on 12 fair ones. On six whole contracts from outside: **10 of 25**, now regression tests.
+- Installs on a phone or computer straight from the browser and updates itself.
 
 `Python` `FastAPI` `MCP` `NumPy` `Tesseract OCR` `PWA` `Docker`
 

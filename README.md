@@ -158,7 +158,7 @@ An AI assistant that has read every one of my repositories. Each answer cites th
 
 Upload a Hebrew rental contract. An agent compares every clause with Israeli rental law, marks what conflicts with it and suggests fairer wording, always quoting the source.
 
-- **Search engine written from scratch**: inverted index, BM25, vector search (LSA), rank fusion, query expansion and relevance feedback.
+- **Search engine written from scratch**: Boolean, BM25, language model, LSA and dense retrieval on a Hebrew **Word2Vec** trained for the project, ordered by a learned ranker. MAP **0.60** vs 0.32 for BM25 on 30 held-out questions.
 - The agent picks tools over **MCP**, including two live public APIs, and a second agent rejects findings without a source.
 - Independent test on 24 clauses written by ChatGPT: **9 of 12** unfair ones found on the first run, **0 false alarms** on 12 fair ones. On six whole contracts from outside: **10 of 25**, now regression tests.
 - Every check ends with a plain summary and a designed **PDF report**, kept only on the user's device.

@@ -203,20 +203,6 @@ Scores every card transaction as it arrives (**APPROVE / REVIEW / BLOCK**) with 
 [Quick start (1 command)](https://github.com/yakov-ashgar27/guardstream#quick-start) · [📐 DFD & ERD](https://github.com/yakov-ashgar27/guardstream/blob/main/docs/DIAGRAMS.md) · [Code](https://github.com/yakov-ashgar27/guardstream)
 </td>
 </tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://yakov-ashgar27.github.io/demo/signalmap/#demo"><img src="https://yakov-ashgar27.github.io/img/projects/signalmap.webp" alt="SignalMap Pro reception map with the best spot marked" width="50%"></a>
-
-### [📶 SignalMap Pro](https://github.com/yakov-ashgar27/signalmap-pro)
-Maps reception in a room from real measurements, marks **the best spot**, and helps a weak connection: channel, DNS and packet-size checks, plus a filter for background traffic. One shared interface on **Windows, Android and the browser**.
-
-**Honest by design:** the map never shows a value better than the best measured one, and it says so when the data can't give an answer. **37 tests**.
-
-`JavaScript` `WebGL2` `Python` `FastAPI` `Kotlin` `Capacitor`
-
-**[▶ Live demo](https://yakov-ashgar27.github.io/demo/signalmap/#demo)** (Hebrew, simulated readings) · [Download](https://github.com/yakov-ashgar27/signalmap-pro/releases/latest) · [Code](https://github.com/yakov-ashgar27/signalmap-pro)
-</td>
-</tr>
 </table>
 
 ## 🚧 In development

@@ -166,7 +166,7 @@ Upload a Hebrew rental contract. An agent compares every clause with Israeli ren
 
 `Python` `FastAPI` `MCP` `NumPy` `Tesseract OCR` `PWA` `Docker`
 
-**[▶ Open the app](https://clean-lease.onrender.com)** (Hebrew, first load can take a minute) · [Project page](https://yakov-ashgar27.github.io/clean-lease.html) · [Code](https://github.com/yakov-ashgar27/clean-lease)
+**[▶ Open the app](https://clean-lease.onrender.com)** (Hebrew, first load can take a minute) · [Project page](https://yakov-ashgar27.github.io/clean-lease.html) · [Notebook](https://github.com/yakov-ashgar27/clean-lease/blob/main/clean_lease.ipynb) · [Code](https://github.com/yakov-ashgar27/clean-lease)
 
 </td>
 </tr>
